@@ -1,0 +1,84 @@
+/*
+LECTURE : site d'une praticienne bien-être en zone rurale, public adulte et senior. Style demandé : minimaliste, japandi.
+DIALS   : variance 4, mouvement 2, densité 2.
+COULEUR : rose pastel en fond (trois nuances proches), encre charbon ; un accent vieux rose plus soutenu pour les petits repères.
+TYPE    : Zen Kaku Gothic New (gothique japonaise), graisses légères, interlignage aéré.
+FORMES  : angles droits partout, rayon 2 px sur boutons et champs. Lignes fines de 1 px.
+*/
+:root{color-scheme:light;
+--bg:#F5E2E3;--paper:#FAEFEF;--surface:#EDD0D3;--ink:#2F2A2B;--mute:#67595D;--line:#E3C6C9;--accent:#B26F78;
+--font:"Zen Kaku Gothic New",ui-sans-serif,system-ui,sans-serif;--ease:cubic-bezier(.25,.6,.3,1)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.85 var(--font);overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-weight:500;line-height:1.3;letter-spacing:.005em;text-wrap:balance;margin:0}
+h1{font-size:clamp(32px,3.9vw,50px);line-height:1.25}
+h2{font-size:clamp(26px,2.8vw,36px)}
+h3{font-size:clamp(18px,1.6vw,21px);line-height:1.45}
+p{margin:0 0 1.1em;max-width:60ch}a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(6vw,20px)}
+.band{padding-block:clamp(88px,11vw,160px)}
+.lead{font-size:clamp(17px,1.4vw,19px);color:var(--mute)}
+.mute{color:var(--mute)}
+.tel{white-space:nowrap;font-variant-numeric:tabular-nums}
+.rule{width:48px;height:1px;background:var(--accent);margin:0 0 28px;border:0}
+[hidden]{display:none!important}
+:focus-visible{outline:1.5px solid var(--ink);outline-offset:4px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important}html{scroll-behavior:auto}}
+
+/* Boutons : un principal plein charbon, un secondaire au trait */
+.btn{display:inline-flex;align-items:center;gap:12px;min-height:50px;padding:0 26px;border-radius:2px;border:1px solid var(--ink);background:transparent;color:var(--ink);font:500 15px var(--font);letter-spacing:.04em;text-decoration:none;cursor:pointer;white-space:nowrap;transition:background .2s var(--ease),color .2s var(--ease)}
+.btn:hover{background:var(--ink);color:var(--paper)}
+.btn.primary{background:var(--ink);color:var(--paper)}
+.btn.primary:hover{background:#4A4345}
+.btn .ph-light{font-size:18px;transition:transform .2s var(--ease)}
+.btn:hover .ph-arrow-right{transform:translateX(3px)}
+.link{display:inline-flex;align-items:center;gap:8px;text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:2px;transition:border-color .2s}
+.link:hover{border-color:var(--ink)}
+
+/* En-tête : nom en texte seul */
+.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 94%,transparent);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:72px}
+.brand{text-decoration:none;font-weight:500;font-size:17px;letter-spacing:.08em;white-space:nowrap}
+.nav{display:flex;gap:4px;list-style:none;margin:0;padding:0;align-items:center}
+.nav a{display:block;padding:10px 13px;text-decoration:none;font-size:14px;letter-spacing:.03em;color:var(--mute);transition:color .2s;white-space:nowrap}
+.nav a:hover,.nav a.on{color:var(--ink)}
+.nav a.on{text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:8px;text-decoration-thickness:1px}
+.nav .cta a{margin-left:10px;border:1px solid var(--ink);border-radius:2px;color:var(--ink);padding:9px 18px}
+.nav .cta a:hover{background:var(--ink);color:var(--paper)}
+.burger{display:none;width:46px;height:46px;border:1px solid var(--line);border-radius:2px;background:transparent;color:inherit;cursor:pointer;font-size:22px}
+@media(max-width:1000px){
+ .burger{display:grid;place-items:center}
+ .nav{position:fixed;inset:72px 0 auto 0;flex-direction:column;align-items:stretch;padding:8px max(6vw,20px) 28px;background:var(--bg);border-bottom:1px solid var(--line);visibility:hidden;opacity:0;transition:opacity .2s,visibility .2s}
+ .top.open .nav{visibility:visible;opacity:1}
+ .nav a{font-size:18px;padding:16px 0;border-bottom:1px solid var(--line)}
+ .nav a.on{text-decoration:none}
+ .nav .cta a{margin:20px 0 0;text-align:center}
+}
+
+/* Liste des soins */
+.rows{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.rows a{position:relative;display:grid;grid-template-columns:120px minmax(0,1fr) minmax(0,1fr) 32px;gap:clamp(16px,3vw,48px);align-items:center;padding:clamp(26px,3vw,38px) 0;text-decoration:none;border-bottom:1px solid var(--line);isolation:isolate}
+.rows a::before{content:"";position:absolute;inset:0 calc(-1 * max(2vw,12px));background:var(--paper);opacity:0;transition:opacity .25s var(--ease);z-index:-1}
+.rows a:hover::before,.rows a:focus-visible::before{opacity:1}
+.thumb{position:relative;display:grid;place-items:center;aspect-ratio:4/3;background:var(--surface);overflow:hidden}
+.thumb .ph-light{font-size:28px;color:var(--accent)}
+.thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .5s var(--ease)}
+.rows a:hover .thumb img{transform:scale(1.04)}
+.rows h3{font-size:clamp(20px,2vw,26px)}
+.rows p{margin:0;font-size:15px}
+.rows .go{font-size:22px;justify-self:end;color:var(--ink);transition:transform .25s var(--ease)}
+.rows a:hover .go{transform:translateX(5px)}
+@media(max-width:720px){.rows a{grid-template-columns:88px minmax(0,1fr) 24px;row-gap:4px}.thumb{grid-row:1/3;align-self:start}.rows h3,.rows p{grid-column:2}.rows .go{grid-row:1/3;grid-column:3}}
+
+/* Pied de page */
+.foot{border-top:1px solid var(--line);padding:64px 0 36px}
+.foot .wrap{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr);gap:36px}
+.foot h3{font-size:14px;letter-spacing:.06em;margin-bottom:14px}
+.foot p,.foot li{font-size:14px;color:var(--mute)}
+.foot ul{list-style:none;padding:0;margin:0;display:grid;gap:6px}
+.foot a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line)}
+.foot .fine{grid-column:1/-1;border-top:1px solid var(--line);padding-top:22px;margin:10px 0 0;font-size:13px;max-width:none}
+@media(max-width:760px){.foot .wrap{grid-template-columns:minmax(0,1fr)}}
+img.nf{visibility:hidden}
+.s-photo:has(img.nf){display:none}
