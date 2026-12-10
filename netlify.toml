@@ -1,0 +1,7 @@
+# Netlify génère le site à partir de content/ puis publie le dossier _site/.
+[build]
+  command = "node build.mjs"
+  publish = "_site"
+
+[build.environment]
+  NODE_VERSION = "22"

@@ -1,0 +1,12 @@
+{
+  "name": "amessence-harmonie",
+  "private": true,
+  "description": "Site d'Amessence Harmonie : contenus dans content/, modifiables via Pages CMS, générés en HTML statique par build.mjs (sans dépendance).",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

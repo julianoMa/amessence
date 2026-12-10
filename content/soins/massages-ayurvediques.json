@@ -1,0 +1,60 @@
+{
+  "titre": "Massages ayurvédiques",
+  "ordre": 1,
+  "icone": "drop",
+  "resume": "Huiles végétales tièdes et gestes enveloppants, venus de la tradition indienne. Et le soin rituel Rebozo.",
+  "meta_description": "Des soins à l'huile tiède, venus de la tradition indienne, pour relâcher le corps, apaiser le mental et retrouver de l'élan.",
+  "meta_search": "Page de présentation des massages ayurvédiques d'une relaxologue : origine, déroulé de la séance, bienfaits recherchés et précautions, avec un lien pour demander un rendez-vous. Mise en page claire et typographique avec une fiche pratique et un sommaire.",
+  "texte": "Des soins à l'huile tiède, venus de la tradition indienne, pour relâcher le corps, apaiser le mental et retrouver de l'élan.",
+  "fiche": [
+    {
+      "label": "Pour qui",
+      "valeur": "Adultes, adolescents, seniors"
+    },
+    {
+      "label": "Où",
+      "valeur": "Alban, Laval-Roquecezière, à domicile"
+    },
+    {
+      "label": "Produits",
+      "valeur": "Huiles végétales, farines, épices"
+    },
+    {
+      "label": "Formation",
+      "valeur": "Certifiée en 2016"
+    }
+  ],
+  "photo": "https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=2000&q=70",
+  "photo_alt": "Mains qui massent le dos d'une personne allongée",
+  "photo_legende": "Photo Unsplash, Toa Heftiba",
+  "presentation": "L'Ayurvéda, que l'on traduit souvent par « science de la vie », est la médecine traditionnelle de l'Inde. Ses soins corporels considèrent la personne dans son ensemble : le corps, le souffle, les émotions et le rythme de vie.\n\nLe plus connu est l'Abhyanga, un massage du corps entier à l'huile végétale chaude. Les gestes sont enveloppants : lents et profonds pour apaiser, plus vifs pour redonner du tonus.\n\nJe choisis mes produits, tous naturels, selon votre constitution et votre état du moment : huiles végétales, farines, épices.\n\n### Le soin rituel Rebozo\n\nJe propose aussi le soin rituel Rebozo, venu de la tradition mexicaine. Un long châle tissé, le rebozo, sert à bercer, envelopper puis resserrer doucement le corps. On le propose souvent pour marquer un passage de vie : après une naissance, une séparation, un changement.",
+  "seance": [
+    {
+      "titre": "Un temps d'échange",
+      "texte": "Votre rythme, votre sommeil, vos tensions, ce que vous attendez du soin."
+    },
+    {
+      "titre": "Le bilan",
+      "texte": "Je repère les déséquilibres du moment et je vous propose un soin adapté. Si un autre soin me semble plus juste, je vous le dis : la décision reste la vôtre."
+    },
+    {
+      "titre": "Le massage",
+      "texte": "Allongé·e sur la table, au chaud, dans le respect de votre pudeur."
+    },
+    {
+      "titre": "Le repos",
+      "texte": "Quelques minutes pour laisser le corps intégrer le soin."
+    },
+    {
+      "titre": "Votre fiche conseils",
+      "texte": "Des repères simples à appliquer chez vous : alimentation, tisanes, hygiène de vie, respiration."
+    }
+  ],
+  "bienfaits": [
+    "Un relâchement profond des tensions musculaires et nerveuses",
+    "Un mental plus calme, un sommeil souvent plus serein",
+    "Une peau nourrie et une sensation de légèreté",
+    "Un moment pour se reconnecter à son corps"
+  ],
+  "precautions": "Signalez lors de l'échange une grossesse, une fièvre, une inflammation, un problème de peau ou un traitement en cours : le soin sera adapté ou reporté."
+}

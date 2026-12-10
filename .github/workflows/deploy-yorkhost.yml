@@ -1,0 +1,75 @@
+# Génère le site et l'envoie chez Yorkhost (SFTP, ou FTP) à chaque modification de la branche principale (master),
+# y compris les enregistrements faits depuis Pages CMS.
+# Secrets à créer dans GitHub (Settings > Secrets and variables > Actions) :
+#   YORKHOST_HOST         ex. ftp.mondomaine.fr
+#   YORKHOST_USER         identifiant SFTP/FTP
+#   YORKHOST_PASSWORD     mot de passe SFTP/FTP
+#   YORKHOST_REMOTE_PATH  dossier du site sur le serveur, ex. /public_html
+#   YORKHOST_PORT         facultatif (22 en SFTP, 21 en FTP par défaut)
+#   YORKHOST_PROTOCOL     facultatif : sftp (par défaut) ou ftp
+# Tant que ces secrets n'existent pas, le site est quand même généré et l'envoi est simplement sauté.
+
+name: Déploiement Yorkhost
+
+on:
+  push:
+    branches: [master, main]
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-yorkhost
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Générer le site
+        run: node build.mjs
+
+      - name: Vérifier les secrets
+        id: check
+        env:
+          HOST: ${{ secrets.YORKHOST_HOST }}
+          USER: ${{ secrets.YORKHOST_USER }}
+          PASS: ${{ secrets.YORKHOST_PASSWORD }}
+          REMOTE: ${{ secrets.YORKHOST_REMOTE_PATH }}
+        run: |
+          if [ -n "$HOST" ] && [ -n "$USER" ] && [ -n "$PASS" ] && [ -n "$REMOTE" ]; then
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "::warning::Secrets Yorkhost absents : site généré mais pas envoyé."
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Installer lftp
+        if: steps.check.outputs.ready == 'true'
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq lftp
+
+      - name: Envoyer sur Yorkhost
+        if: steps.check.outputs.ready == 'true'
+        env:
+          HOST: ${{ secrets.YORKHOST_HOST }}
+          USER: ${{ secrets.YORKHOST_USER }}
+          LFTP_PASSWORD: ${{ secrets.YORKHOST_PASSWORD }}
+          REMOTE: ${{ secrets.YORKHOST_REMOTE_PATH }}
+          PORT: ${{ secrets.YORKHOST_PORT }}
+          PROTOCOL: ${{ secrets.YORKHOST_PROTOCOL }}
+        run: |
+          PROTOCOL="${PROTOCOL:-sftp}"
+          if [ "$PROTOCOL" = "sftp" ]; then PORT="${PORT:-22}"; else PORT="${PORT:-21}"; fi
+          lftp -u "$USER" --env-password -p "$PORT" "$PROTOCOL://$HOST" <<LFTP
+          set net:max-retries 3
+          set net:timeout 30
+          set sftp:auto-confirm yes
+          set ftp:ssl-allow yes
+          mirror --reverse --verbose --parallel=4 --exclude-glob .* _site/ "$REMOTE"
+          bye
+          LFTP

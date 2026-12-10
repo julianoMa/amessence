@@ -1,0 +1,68 @@
+{
+  "titre": "Yoga",
+  "ordre": 4,
+  "icone": "flower-lotus",
+  "resume": "Le Viniyoga : une pratique adaptée à votre corps, guidée par le souffle.",
+  "meta_description": "Le Viniyoga : un yoga qui s'adapte à vous, et non l'inverse. Postures, souffle et attention, au rythme de chacun.",
+  "meta_search": "Page de présentation de cours de yoga selon la pédagogie Viniyoga : principes, déroulé d'une séance, bienfaits recherchés, précautions et demande de rendez-vous. Mise en page claire et typographique avec une fiche pratique et un sommaire.",
+  "texte": "Le Viniyoga : un yoga qui s'adapte à vous, et non l'inverse. Postures, souffle et attention, au rythme de chacun.",
+  "fiche": [
+    {
+      "label": "Pour qui",
+      "valeur": "Adultes, enfants, seniors"
+    },
+    {
+      "label": "Séances",
+      "valeur": "En groupe ou individuelles"
+    },
+    {
+      "label": "Où",
+      "valeur": "À domicile, en milieu scolaire, en structure de vie et de soins"
+    },
+    {
+      "label": "Pédagogie",
+      "valeur": "Viniyoga"
+    },
+    {
+      "label": "Mutuelle",
+      "valeur": "Prise en charge par certaines"
+    },
+    {
+      "label": "Formation",
+      "valeur": "Enseignante certifiée, 2021"
+    }
+  ],
+  "photo": "https://images.unsplash.com/photo-1683056255281-e52a141924f0?auto=format&fit=crop&w=2000&q=70",
+  "photo_alt": "Groupe de personnes pratiquant le yoga dans une salle",
+  "photo_legende": "Photo Unsplash, Jaspinder Singh",
+  "presentation": "Le Viniyoga s'inscrit dans l'enseignement de T. Krishnamacharya, transmis et développé par son fils T.K.V. Desikachar. Son principe central : adapter la pratique à la personne, à son âge, à son corps, à sa santé et à ses objectifs.\n\nLe souffle guide chaque mouvement. Les postures s'enchaînent avec progressivité, souvent en mouvement avant d'être tenues, pour respecter les articulations et installer une attention calme.\n\nIl n'est pas nécessaire d'être souple ni sportif : on part de là où vous êtes.\n\nJ'enseigne aux adultes, aux enfants et aux seniors, en séances de groupe et individuelles : à domicile, en milieu scolaire, en structure de vie et de soins. J'ajuste mon enseignement pour les enfants et les adultes en situation de handicap (physique, psychique, mental). Demandez-moi les créneaux proposés.",
+  "seance": [
+    {
+      "titre": "Un temps d'échange",
+      "texte": "Votre corps, votre histoire, vos envies : la séance se construit à partir de vous."
+    },
+    {
+      "titre": "L'arrivée",
+      "texte": "Quelques respirations pour poser l'attention."
+    },
+    {
+      "titre": "La pratique",
+      "texte": "Postures accompagnées par le souffle, avec progressivité."
+    },
+    {
+      "titre": "Le retour au calme",
+      "texte": "Relaxation ou temps de respiration guidée."
+    },
+    {
+      "titre": "Pour la maison",
+      "texte": "Si vous le souhaitez, une courte pratique à refaire chez vous."
+    }
+  ],
+  "bienfaits": [
+    "Souplesse et tonus, progressivement",
+    "Une respiration plus ample et plus calme",
+    "Une meilleure concentration",
+    "Des outils concrets pour gérer le stress au quotidien"
+  ],
+  "precautions": "Signalez toute douleur, opération récente, grossesse ou problème de santé : la pratique sera adaptée. En cas de doute, demandez l'avis de votre médecin."
+}

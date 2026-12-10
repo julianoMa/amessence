@@ -1,0 +1,12 @@
+{
+  "titre": "Contact",
+  "texte": "Appelez-moi et nous trouverons ensemble le soin qui vous convient. Je reçois uniquement sur rendez-vous.",
+  "telephone_titre": "Téléphone et SMS",
+  "lieux_titre": "Lieux",
+  "lieux": [
+    { "nom": "Laval-Roquecezière", "adresse": "12380 Laval-Roquecezière", "precision": "" },
+    { "nom": "Alban", "adresse": "81250 Alban", "precision": "Adresse donnée à la prise de rendez-vous" }
+  ],
+  "domicile_titre": "À domicile",
+  "domicile_texte": "Je me déplace chez vous dans les environs. Appelez-moi pour convenir du secteur."
+}
