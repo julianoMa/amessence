@@ -1,4 +1,4 @@
-# Génère le site et l'envoie chez Yorkhost (SFTP, ou FTP) à chaque modification de la branche main,
+# Génère le site et l'envoie chez Yorkhost (SFTP, ou FTP) à chaque modification de la branche principale (master),
 # y compris les enregistrements faits depuis Pages CMS.
 # Secrets à créer dans GitHub (Settings > Secrets and variables > Actions) :
 #   YORKHOST_HOST         ex. ftp.mondomaine.fr
@@ -13,7 +13,7 @@ name: Déploiement Yorkhost
 
 on:
   push:
-    branches: [main]
+    branches: [master, main]
   workflow_dispatch:
 
 concurrency:

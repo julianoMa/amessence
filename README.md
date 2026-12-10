@@ -7,4 +7,4 @@ Site vitrine statique, sans dépendance.
 - `templates/` : la mise en page (HTML), `static/` : CSS et JS copiés tels quels.
 - `node build.mjs` (Node 18+) génère le site dans `_site/`.
 
-Déploiement : Netlify (voir `netlify.toml`) et Yorkhost via `.github/workflows/deploy-yorkhost.yml` à chaque push sur `main`.
+Déploiement : Netlify (voir `netlify.toml`) et Yorkhost via `.github/workflows/deploy-yorkhost.yml` à chaque push sur `master`.
