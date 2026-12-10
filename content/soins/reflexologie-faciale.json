@@ -1,0 +1,60 @@
+{
+  "titre": "Réflexologie faciale",
+  "ordre": 2,
+  "icone": "smiley-blank",
+  "resume": "Le Dien Chan : des points du visage stimulés, en restant habillé·e.",
+  "meta_description": "Le Dien Chan, une méthode vietnamienne tout en douceur : stimuler des points précis du visage pour inviter le corps entier à se rééquilibrer.",
+  "meta_search": "Page de présentation de la réflexologie faciale Dien Chan : origine vietnamienne, déroulé d'une séance, bienfaits recherchés, précautions et demande de rendez-vous. Mise en page claire et typographique avec une fiche pratique et un sommaire.",
+  "texte": "Le Dien Chan, une méthode vietnamienne tout en douceur : stimuler des points précis du visage pour inviter le corps entier à se rééquilibrer.",
+  "fiche": [
+    {
+      "label": "Pour qui",
+      "valeur": "Adultes, adolescents, seniors"
+    },
+    {
+      "label": "Tenue",
+      "valeur": "Vous restez habillé·e"
+    },
+    {
+      "label": "Mutuelle",
+      "valeur": "Prise en charge par certaines"
+    },
+    {
+      "label": "Formation",
+      "valeur": "Niveaux 1 et 2, 2014"
+    }
+  ],
+  "photo": "https://images.unsplash.com/photo-1790244338456-af6194d2436e?auto=format&fit=crop&w=2000&q=70",
+  "photo_alt": "Doigts posés sur les tempes d'une personne allongée, les yeux fermés",
+  "photo_legende": "Photo Unsplash, Rosalie Gdy",
+  "presentation": "Le Dien Chan est né au Vietnam dans les années 1980, sous l'impulsion du professeur Bùi Quốc Châu et de son équipe. Il repose sur une idée simple : le visage est une carte du corps, où certaines zones et certains points correspondent aux organes et aux fonctions.\n\nPar de légères pressions des doigts et à l'aide de petits outils à bout arrondi (rouleaux, stylets), je stimule ces points pour soutenir l'équilibre de l'organisme.",
+  "seance": [
+    {
+      "titre": "Un temps d'échange",
+      "texte": "Ce qui vous amène, ce que vous ressentez en ce moment."
+    },
+    {
+      "titre": "Le repérage",
+      "texte": "J'observe le visage et je choisis les points à travailler."
+    },
+    {
+      "titre": "La stimulation",
+      "texte": "Allongé·e, les yeux fermés : pressions, glissés, petits outils."
+    },
+    {
+      "titre": "Le repos",
+      "texte": "Un moment calme pour laisser agir."
+    },
+    {
+      "titre": "Les gestes à refaire",
+      "texte": "Quelques points simples à stimuler vous-même, chez vous, au quotidien."
+    }
+  ],
+  "bienfaits": [
+    "Une détente rapide, même en peu de temps",
+    "Un apaisement du stress et des tensions",
+    "Une approche non intrusive, habillé·e",
+    "Des gestes d'auto-soin à garder pour soi"
+  ],
+  "precautions": "Évitez de stimuler une peau lésée ou irritée. Le Dien Chan est une pratique de bien-être : il accompagne, il ne soigne pas une maladie."
+}

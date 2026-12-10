@@ -1,0 +1,52 @@
+{
+  "titre": "Soins énergétiques",
+  "ordre": 3,
+  "icone": "waveform",
+  "resume": "Par les mains, aider le corps à retrouver son équilibre.",
+  "meta_description": "Des soins énergétiques pour aider les corps, physiques et subtils, à retrouver leur équilibre.",
+  "meta_search": "Page de présentation des soins énergétiques de bien-être : rééquilibrage des corps physiques et subtils par les mains, déroulé, bienfaits recherchés, précautions et demande de rendez-vous. Mise en page claire et typographique avec une fiche pratique et un sommaire.",
+  "texte": "Aider les corps, physiques et subtils, à retrouver l'équilibre qui permet la meilleure qualité de vie.",
+  "fiche": [
+    {
+      "label": "Pour qui",
+      "valeur": "Adultes, adolescents, seniors"
+    },
+    {
+      "label": "Tenue",
+      "valeur": "Vous restez habillé·e"
+    },
+    {
+      "label": "Approche",
+      "valeur": "Par les mains, l'énergie vitale"
+    },
+    {
+      "label": "Où",
+      "valeur": "Alban, Laval-Roquecezière, à domicile"
+    }
+  ],
+  "photo": "https://images.unsplash.com/photo-1599659593072-10de2e109486?auto=format&fit=crop&w=2000&q=70",
+  "photo_alt": "Deux mains ouvertes, paumes tournées vers le haut",
+  "photo_legende": "Photo Unsplash, Andrew Moca",
+  "presentation": "Les soins énergétiques visent à aider les corps, physiques et subtils, à retrouver l'équilibre parfait permettant la meilleure qualité de vie.\n\nPar ses mains, l'énergéticien se fait canal de l'énergie vitale et l'utilise pour libérer des douleurs ou des blocages, rétablir une circulation énergétique harmonieuse et pleine.",
+  "seance": [
+    {
+      "titre": "Un temps d'échange",
+      "texte": "Ce que vous traversez, ce dont vous avez besoin aujourd'hui."
+    },
+    {
+      "titre": "Le soin",
+      "texte": "Allongé·e et habillé·e, bien installé·e au chaud."
+    },
+    {
+      "titre": "L'intégration",
+      "texte": "Un temps pour revenir doucement, et en parler si vous le souhaitez."
+    }
+  ],
+  "bienfaits": [
+    "Retrouver l'équilibre des corps physiques et subtils",
+    "Libérer des douleurs ou des blocages",
+    "Une circulation énergétique harmonieuse et pleine",
+    "Une meilleure qualité de vie"
+  ],
+  "precautions": "Ces soins complètent, sans les remplacer, un suivi médical ou psychologique. Parlez-moi de votre situation lors de l'échange."
+}

@@ -1,0 +1,20 @@
+{
+  "titre": "Informations",
+  "texte": "Comment se passe une séance.",
+  "etapes": [
+    { "titre": "Échanger", "texte": "Vous me dites ce qui vous amène et ce que vous attendez." },
+    { "titre": "Évaluer", "texte": "Je repère les déséquilibres du moment et je vous propose un soin. Vous décidez." },
+    { "titre": "Soigner", "texte": "J'utilise des produits naturels : huiles végétales, farines, épices." },
+    { "titre": "Intégrer", "texte": "Un temps de repos, puis une fiche de conseils personnalisés pour chez vous." }
+  ],
+  "faq_titre": "Questions pratiques",
+  "faq_texte": "Vous ne trouvez pas votre réponse ? Appelez-moi au {telephone}.",
+  "faq": [
+    { "question": "Comment prendre rendez-vous ?", "reponse": "Par téléphone ou par SMS au 07 69 03 66 88. Je reçois uniquement sur rendez-vous." },
+    { "question": "Quels sont les tarifs ?", "reponse": "Ils dépendent du soin et de sa durée. Je vous les donne au téléphone." },
+    { "question": "Est-ce remboursé ?", "reponse": "Certaines mutuelles prennent en charge la réflexologie Dien Chan, le yoga ou la relaxation. Renseignez-vous auprès de la vôtre." },
+    { "question": "À qui s'adressent les soins ?", "reponse": "Aux adultes, adolescents et seniors. J'adapte chaque soin à votre âge et à votre état du jour." },
+    { "question": "Faut-il prévoir quelque chose ?", "reponse": "Évitez un repas copieux juste avant un massage et gardez un moment calme après la séance." }
+  ],
+  "mention": "Mes pratiques relèvent de la détente et du bien-être. Elles ne remplacent ni un diagnostic ni un traitement médical : en cas de problème de santé, consultez votre médecin."
+}
