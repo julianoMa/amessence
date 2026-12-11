@@ -1,12 +1,25 @@
 {
   "name": "amessence-harmonie",
   "private": true,
-  "description": "Site d'Amessence Harmonie : contenus dans content/, modifiables via Pages CMS, générés en HTML statique par build.mjs (sans dépendance).",
-  "type": "module",
+  "description": "Site d'Amessence Harmonie : Next.js (export statique) + TinaCMS pour l'édition visuelle.",
   "scripts": {
-    "build": "node build.mjs"
+    "dev": "tinacms dev -c \"next dev\"",
+    "build": "node scripts/build.mjs",
+    "start": "npx serve out"
   },
   "engines": {
-    "node": ">=18"
+    "node": ">=20"
+  },
+  "dependencies": {
+    "next": "^16.5.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tinacms": "^3.15.2"
+  },
+  "devDependencies": {
+    "@tinacms/cli": "^4.0.5",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.3",
+    "typescript": "^5.9.3"
   }
 }

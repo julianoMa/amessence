@@ -1,5 +1,5 @@
-# Génère le site et l'envoie chez Yorkhost (SFTP, ou FTP) à chaque modification de la branche principale (master),
-# y compris les enregistrements faits depuis Pages CMS.
+# Construit le site (Next.js, export statique dans out/) et l'envoie chez Yorkhost (SFTP, ou FTP)
+# à chaque modification de la branche principale (master), y compris les enregistrements faits depuis TinaCMS.
 # Secrets à créer dans GitHub (Settings > Secrets and variables > Actions) :
 #   YORKHOST_HOST         ex. ftp.mondomaine.fr
 #   YORKHOST_USER         identifiant SFTP/FTP
@@ -7,7 +7,9 @@
 #   YORKHOST_REMOTE_PATH  dossier du site sur le serveur, ex. /public_html
 #   YORKHOST_PORT         facultatif (22 en SFTP, 21 en FTP par défaut)
 #   YORKHOST_PROTOCOL     facultatif : sftp (par défaut) ou ftp
-# Tant que ces secrets n'existent pas, le site est quand même généré et l'envoi est simplement sauté.
+# Facultatif, pour que /admin fonctionne aussi sur Yorkhost (sinon seul le site est envoyé, sans édition possible là-bas) :
+#   NEXT_PUBLIC_TINA_CLIENT_ID et TINA_TOKEN  mêmes valeurs que sur Netlify
+# Tant que les secrets Yorkhost n'existent pas, le site est quand même construit et l'envoi est simplement sauté.
 
 name: Déploiement Yorkhost
 
@@ -30,9 +32,18 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+          cache: npm
 
-      - name: Générer le site
-        run: node build.mjs
+      - name: Installer les dépendances
+        run: npm ci
+
+      - name: Construire le site
+        env:
+          NEXT_PUBLIC_TINA_CLIENT_ID: ${{ secrets.NEXT_PUBLIC_TINA_CLIENT_ID }}
+          TINA_TOKEN: ${{ secrets.TINA_TOKEN }}
+          TINA_BRANCH: ${{ github.ref_name }}
+          NEXT_TELEMETRY_DISABLED: 1
+        run: npm run build
 
       - name: Vérifier les secrets
         id: check
@@ -45,7 +56,7 @@ jobs:
           if [ -n "$HOST" ] && [ -n "$USER" ] && [ -n "$PASS" ] && [ -n "$REMOTE" ]; then
             echo "ready=true" >> "$GITHUB_OUTPUT"
           else
-            echo "::warning::Secrets Yorkhost absents : site généré mais pas envoyé."
+            echo "::warning::Secrets Yorkhost absents : site construit mais pas envoyé."
             echo "ready=false" >> "$GITHUB_OUTPUT"
           fi
 
@@ -70,6 +81,6 @@ jobs:
           set net:timeout 30
           set sftp:auto-confirm yes
           set ftp:ssl-allow yes
-          mirror --reverse --verbose --parallel=4 --exclude-glob .* _site/ "$REMOTE"
+          mirror --reverse --verbose --parallel=4 --exclude-glob .gitignore --exclude-glob .DS_Store out/ "$REMOTE"
           bye
           LFTP

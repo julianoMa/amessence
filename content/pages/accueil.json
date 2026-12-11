@@ -1,0 +1,156 @@
+{
+  "meta_titre": "Amessence Harmonie, Aude relaxologue",
+  "meta_description": "Aude, masseuse relaxologue et infirmière à Alban (Tarn) et Laval-Roquecezière (Aveyron) : massages ayurvédiques, réflexologie faciale Dien Chan, soins énergétiques, yoga Viniyoga.",
+  "meta_search": "Site vitrine une page d'une masseuse relaxologue qui parle à la première personne : massages ayurvédiques, réflexologie faciale, soins énergétiques et yoga. On y découvre la praticienne et son parcours, les soins, le déroulé d'une séance et les moyens de la contacter. Style minimaliste japandi en rose pastel, lignes fines, encre charbon, photo de mains qui massent et feuille de ginkgo turquoise en fond d'accueil et vignettes photo pour chaque soin.",
+  "blocs": [
+    {
+      "_template": "accueil",
+      "menu": "Accueil",
+      "ancre": "accueil",
+      "titre": "Massages ayurvédiques, réflexologie et yoga",
+      "texte": "Je suis Aude, relaxologue et infirmière depuis 30 ans. Je vous reçois à Alban, à Laval-Roquecezière ou chez vous.",
+      "bouton": "Prendre rendez-vous",
+      "image": "https://images.unsplash.com/photo-1745327883508-b6cd32e5dde5?auto=format&fit=crop&w=2000&q=70",
+      "lieux_titre": "Où me trouver",
+      "lieux": [
+        {
+          "nom": "Laval-Roquecezière, Aveyron",
+          "detail": "12380 Laval-Roquecezière"
+        },
+        {
+          "nom": "Alban, Tarn",
+          "detail": "81250 Alban. Je vous donne l'adresse précise à la prise de rendez-vous."
+        },
+        {
+          "nom": "À domicile",
+          "detail": "Je me déplace chez vous. Secteur à convenir par téléphone."
+        }
+      ]
+    },
+    {
+      "_template": "therapeute",
+      "menu": "Votre thérapeute",
+      "ancre": "therapeute",
+      "titre": "Votre thérapeute",
+      "photo": "",
+      "photo_alt": "Aude dans son cabinet",
+      "photo_attente": "Photo d'Aude à venir",
+      "intro": "Je suis Aude, relaxologue, infirmière, accompagnatrice de l'être humain depuis 30 ans.",
+      "texte": "Passionnée par la rencontre, l'échange et le partage, j'ai soif d'apprendre, avec humilité et humour.\n\nJ'ai été infirmière pendant plus de vingt ans auprès de personnes en souffrance psychique. J'en garde une écoute attentive et le respect du rythme de chacun.\n\nEnseignante en yoga et infirmière, ma longue expérience en tant que soignante auprès d'adultes et d'enfants en situation de handicap (physique, psychique, mental) m'a tout naturellement conduite vers l'enseignement adapté. Avec la certitude que le yoga peut venir toucher chacun au plus profond et ramener de la conscience, et du plaisir là où la vie a été blessée.",
+      "formations_titre": "Mes formations",
+      "formations": [
+        {
+          "annee": "1998",
+          "intitule": "Diplôme d'infirmière"
+        },
+        {
+          "annee": "2014",
+          "intitule": "Certification masso-relaxologue"
+        },
+        {
+          "annee": "2014",
+          "intitule": "Certification réflexologue Dien Chan, niveaux 1 et 2"
+        },
+        {
+          "annee": "2016",
+          "intitule": "Certification soins corporels ayurvédiques"
+        },
+        {
+          "annee": "2021",
+          "intitule": "Certification d'enseignante de yoga, pédagogie Viniyoga"
+        }
+      ]
+    },
+    {
+      "_template": "soins",
+      "menu": "Mes services",
+      "ancre": "services",
+      "titre": "Mes services",
+      "texte": "Chaque soin a sa page : déroulé, bienfaits, précautions."
+    },
+    {
+      "_template": "informations",
+      "menu": "Informations",
+      "ancre": "informations",
+      "titre": "Informations",
+      "texte": "Comment se passe une séance.",
+      "etapes": [
+        {
+          "titre": "Échanger",
+          "texte": "Vous me dites ce qui vous amène et ce que vous attendez."
+        },
+        {
+          "titre": "Évaluer",
+          "texte": "Je repère les déséquilibres du moment et je vous propose un soin. Vous décidez."
+        },
+        {
+          "titre": "Soigner",
+          "texte": "J'utilise des produits naturels : huiles végétales, farines, épices."
+        },
+        {
+          "titre": "Intégrer",
+          "texte": "Un temps de repos, puis une fiche de conseils personnalisés pour chez vous."
+        }
+      ],
+      "faq_titre": "Questions pratiques",
+      "faq_texte": "Vous ne trouvez pas votre réponse ? Appelez-moi au {telephone}.",
+      "faq": [
+        {
+          "question": "Comment prendre rendez-vous ?",
+          "reponse": "Par téléphone ou par SMS au 07 69 03 66 88. Je reçois uniquement sur rendez-vous."
+        },
+        {
+          "question": "Quels sont les tarifs ?",
+          "reponse": "Ils dépendent du soin et de sa durée. Je vous les donne au téléphone."
+        },
+        {
+          "question": "Est-ce remboursé ?",
+          "reponse": "Certaines mutuelles prennent en charge la réflexologie Dien Chan, le yoga ou la relaxation. Renseignez-vous auprès de la vôtre."
+        },
+        {
+          "question": "À qui s'adressent les soins ?",
+          "reponse": "Aux adultes, adolescents et seniors. J'adapte chaque soin à votre âge et à votre état du jour."
+        },
+        {
+          "question": "Faut-il prévoir quelque chose ?",
+          "reponse": "Évitez un repas copieux juste avant un massage et gardez un moment calme après la séance."
+        }
+      ],
+      "mention": "Mes pratiques relèvent de la détente et du bien-être. Elles ne remplacent ni un diagnostic ni un traitement médical : en cas de problème de santé, consultez votre médecin."
+    },
+    {
+      "_template": "temoignages",
+      "menu": "Témoignages",
+      "ancre": "temoignages",
+      "titre": "Témoignages",
+      "accroche": "Ce qu'en disent les personnes que j'accompagne",
+      "texte": "Retrouvez leurs avis sur ma fiche Google. Vous avez reçu un soin ? Vous pouvez y laisser le vôtre.",
+      "bouton": "Lire les avis sur Google",
+      "lien": "https://share.google/bPI5CWYi7nJAD42aB",
+      "avis": []
+    },
+    {
+      "_template": "contact",
+      "menu": "Contact",
+      "ancre": "contact",
+      "titre": "Contact",
+      "texte": "Appelez-moi et nous trouverons ensemble le soin qui vous convient. Je reçois uniquement sur rendez-vous.",
+      "telephone_titre": "Téléphone et SMS",
+      "lieux_titre": "Lieux",
+      "lieux": [
+        {
+          "nom": "Laval-Roquecezière",
+          "adresse": "12380 Laval-Roquecezière",
+          "precision": ""
+        },
+        {
+          "nom": "Alban",
+          "adresse": "81250 Alban",
+          "precision": "Adresse donnée à la prise de rendez-vous"
+        }
+      ],
+      "domicile_titre": "À domicile",
+      "domicile_texte": "Je me déplace chez vous dans les environs. Appelez-moi pour convenir du secteur."
+    }
+  ]
+}
