@@ -25,3 +25,9 @@ Blocs disponibles : haut de page, thérapeute, liste des soins, informations, t�
 
 - Netlify : voir `netlify.toml` (`npm run build`, dossier `out/`).
 - Yorkhost : `.github/workflows/deploy-yorkhost.yml` envoie `out/` en SFTP à chaque push sur `master` (secrets à créer, voir l'en-tête du fichier). `public/.htaccess` donne à Apache les mêmes adresses sans `.html` que Netlify.
+
+## Référencement (SEO)
+
+- `/sitemap.xml` et `/robots.txt` sont générés à chaque build ; l'accueil et les pages de soin contiennent les données structurées schema.org (entreprise locale, soins, FAQ, fil d'Ariane), une adresse canonique et un aperçu de partage (Open Graph).
+- Dans Tina, **Réglages généraux** : renseigner **Adresse du site** (ex. `https://www.mondomaine.fr`), sinon les liens absolus utilisent la variable `NEXT_PUBLIC_SITE_URL` ou l'adresse Netlify. Facultatif : image d'aperçu des partages, lien de la fiche Google, horaires.
+- Après la mise en ligne : déclarer le site dans Google Search Console et y soumettre `https://<site>/sitemap.xml`.

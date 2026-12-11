@@ -124,6 +124,36 @@ export default defineConfig({
           { type: 'string', name: 'soins_mention', label: 'Mention bien-être (pages de soin)', ui: textarea },
           { type: 'string', name: 'soins_autres_titre', label: 'Titre « Les autres soins »' },
           { type: 'string', name: 'soins_question', label: 'Phrase avant le dernier bouton (pages de soin)' },
+          {
+            type: 'string', name: 'url_site', label: 'Adresse du site',
+            description: 'Adresse complète du site en ligne, par exemple https://www.amessence-harmonie.fr. Sert à Google (plan du site, adresses canoniques) et aux aperçus de partage.',
+          },
+          {
+            type: 'image', name: 'image_partage', label: "Image d'aperçu des partages",
+            description: "Image affichée quand on partage le site sur Facebook, WhatsApp ou par SMS (idéalement 1200 x 630). Sans image, la photo d'accueil est utilisée.",
+          },
+          {
+            type: 'string', name: 'fiche_google', label: 'Lien de la fiche Google',
+            description: "Lien de la fiche d'établissement Google (Maps). Indique à Google que le site et la fiche sont la même entreprise.",
+          },
+          {
+            type: 'object', name: 'horaires', label: "Horaires d'ouverture", list: true,
+            description: 'Facultatif. Affichés par Google dans les résultats de recherche.',
+            ui: { itemProps: (h: any) => ({ label: [h?.jours?.join(', '), h?.ouverture && `${h.ouverture}-${h.fermeture}`].filter(Boolean).join(' ') || 'Créneau' }) },
+            fields: [
+              {
+                type: 'string', name: 'jours', label: 'Jours', list: true,
+                options: [
+                  { value: 'Monday', label: 'Lundi' }, { value: 'Tuesday', label: 'Mardi' },
+                  { value: 'Wednesday', label: 'Mercredi' }, { value: 'Thursday', label: 'Jeudi' },
+                  { value: 'Friday', label: 'Vendredi' }, { value: 'Saturday', label: 'Samedi' },
+                  { value: 'Sunday', label: 'Dimanche' },
+                ],
+              },
+              { type: 'string', name: 'ouverture', label: 'Ouverture (ex. 09:00)' },
+              { type: 'string', name: 'fermeture', label: 'Fermeture (ex. 18:00)' },
+            ],
+          },
         ],
       },
     ],
