@@ -1,3 +1,10 @@
-_site/
 node_modules/
+.next/
+out/
+_site/
+next-env.d.ts
+tsconfig.tsbuildinfo
+# Fichiers générés par TinaCMS (recréés à chaque build) ; tina/tina-lock.json, lui, doit être versionné.
+tina/__generated__/
+public/admin/
 .DS_Store

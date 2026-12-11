@@ -1,0 +1,33 @@
+/* Blocs ajoutables depuis TinaCMS : mêmes codes que la maquette (angles droits, filets de 1 px, rose et charbon). */
+.fond-clair{background:var(--paper)}
+.fond-soutenu{background:var(--surface)}
+.bloc-tp:not(.fond-clair):not(.fond-soutenu),.bloc-seul:not(.fond-clair):not(.fond-soutenu),
+.bloc-galerie:not(.fond-clair):not(.fond-soutenu),.bloc-appel:not(.fond-clair):not(.fond-soutenu){border-top:1px solid var(--line)}
+.bloc-texte{margin-top:28px}
+.bloc-texte h3{margin:32px 0 12px}
+.bloc-texte .lead{margin-bottom:28px}
+
+/* Texte et photo */
+.bloc-tp .wrap{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(40px,8vw,128px);align-items:center}
+.bloc-tp.photo-gauche .wrap{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}
+.bloc-tp.photo-gauche .bloc-photo{order:-1}
+.bloc-tp .btn{margin-top:12px}
+.bloc-photo{margin:0;aspect-ratio:4/5;background:var(--surface);overflow:hidden;display:grid;place-items:center;color:var(--mute)}
+.bloc-photo img{width:100%;height:100%;object-fit:cover;display:block}
+.bloc-photo .ph-light{font-size:32px}
+@media(max-width:860px){.bloc-tp .wrap,.bloc-tp.photo-gauche .wrap{grid-template-columns:minmax(0,1fr)}.bloc-tp.photo-gauche .bloc-photo{order:0}.bloc-photo{aspect-ratio:3/2;max-width:620px}}
+
+/* Galerie */
+.bloc-galerie .lead{margin:14px 0 0}
+.galerie{list-style:none;margin:clamp(40px,5vw,64px) 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(260px,100%),1fr));gap:clamp(16px,2.4vw,32px)}
+.galerie figure{margin:0}
+.galerie img,.galerie figure>.ph-light{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;background:var(--surface)}
+.galerie figure>.ph-light{display:grid;place-items:center;font-size:32px;color:var(--mute)}
+.galerie figcaption{font-size:14px;color:var(--mute);margin-top:10px;line-height:1.6}
+
+/* Texte seul */
+.bloc-seul .bloc-texte{max-width:68ch}
+
+/* Phrase et bouton */
+.bloc-appel{padding-block:clamp(56px,7vw,96px)}
+.bloc-appel .cta-end{margin-top:0}
