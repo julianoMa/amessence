@@ -1,12 +1,6 @@
 {
-  "meta_titre": "Amessence Harmonie, Aude relaxologue",
-  "meta_description": "Aude, masseuse relaxologue et infirmière à Alban (Tarn) et Laval-Roquecezière (Aveyron) : massages ayurvédiques, réflexologie faciale Dien Chan, soins énergétiques, yoga Viniyoga.",
-  "meta_search": "Site vitrine une page d'une masseuse relaxologue qui parle à la première personne : massages ayurvédiques, réflexologie faciale, soins énergétiques et yoga. On y découvre la praticienne et son parcours, les soins, le déroulé d'une séance et les moyens de la contacter. Style minimaliste japandi en rose pastel, lignes fines, encre charbon, photo de mains qui massent et feuille de ginkgo turquoise en fond d'accueil et vignettes photo pour chaque soin.",
   "blocs": [
     {
-      "_template": "accueil",
-      "menu": "Accueil",
-      "ancre": "accueil",
       "titre": "Massages ayurvédiques, réflexologie et yoga",
       "texte": "Je suis Aude, relaxologue et infirmière depuis 30 ans. Je vous reçois à Alban, à Laval-Roquecezière ou chez vous.",
       "bouton": "Prendre rendez-vous",
@@ -25,14 +19,13 @@
           "nom": "À domicile",
           "detail": "Je me déplace chez vous. Secteur à convenir par téléphone."
         }
-      ]
+      ],
+      "menu": "Accueil",
+      "ancre": "accueil",
+      "_template": "accueil"
     },
     {
-      "_template": "therapeute",
-      "menu": "Votre thérapeute",
-      "ancre": "therapeute",
       "titre": "Votre thérapeute",
-      "photo": "",
       "photo_alt": "Aude dans son cabinet",
       "photo_attente": "Photo d'Aude à venir",
       "intro": "Je suis Aude, relaxologue, infirmière, accompagnatrice de l'être humain depuis 30 ans.",
@@ -59,19 +52,19 @@
           "annee": "2021",
           "intitule": "Certification d'enseignante de yoga, pédagogie Viniyoga"
         }
-      ]
+      ],
+      "menu": "Votre thérapeute",
+      "ancre": "therapeute",
+      "_template": "therapeute"
     },
     {
-      "_template": "soins",
+      "titre": "Mes services",
+      "texte": "Chaque soin a sa page : déroulé, bienfaits, précautions.",
       "menu": "Mes services",
       "ancre": "services",
-      "titre": "Mes services",
-      "texte": "Chaque soin a sa page : déroulé, bienfaits, précautions."
+      "_template": "soins"
     },
     {
-      "_template": "informations",
-      "menu": "Informations",
-      "ancre": "informations",
       "titre": "Informations",
       "texte": "Comment se passe une séance.",
       "etapes": [
@@ -116,23 +109,23 @@
           "reponse": "Évitez un repas copieux juste avant un massage et gardez un moment calme après la séance."
         }
       ],
-      "mention": "Mes pratiques relèvent de la détente et du bien-être. Elles ne remplacent ni un diagnostic ni un traitement médical : en cas de problème de santé, consultez votre médecin."
+      "mention": "Mes pratiques relèvent de la détente et du bien-être. Elles ne remplacent ni un diagnostic ni un traitement médical : en cas de problème de santé, consultez votre médecin.",
+      "menu": "Informations",
+      "ancre": "informations",
+      "_template": "informations"
     },
     {
-      "_template": "temoignages",
-      "menu": "Témoignages",
-      "ancre": "temoignages",
       "titre": "Témoignages",
       "accroche": "Ce qu'en disent les personnes que j'accompagne",
       "texte": "Retrouvez leurs avis sur ma fiche Google. Vous avez reçu un soin ? Vous pouvez y laisser le vôtre.",
       "bouton": "Lire les avis sur Google",
-      "lien": "https://share.google/bPI5CWYi7nJAD42aB",
-      "avis": []
+      "lien": "https://www.google.com/search?sca_esv=e72e513668d862a0&sxsrf=AKL5yDjvkkHvgJctmiWCLpUdZ9PIGbOC_Q:1796990875087&q=AUDE+DELISMELE+-AMESSENCE+HARMONIE&si=AE1YtOqiKPb2pdLXAi8quZ9vbH4aVq_aX8-3H9iFBLpRNK95c8qiCVoI8kMZBwwrIUTrRoME4IxcSuQ8dSV4qwGDh9BuzT4HeclLgIJWoIijS4-ewU0DowI%3D&uds=AE2AFgZLGYEqqXl5y8bjyRyw-dT3fsOFPYA-W7fWzmrLxRgQch29jwVdoJdiC8VHksyBekll1oHCaEtnWC_-oeF6Q86-MlZJjWsnoLp-sMdh9-WEfM9WV5CkJvg75t9phUXsP9CFu4fm&sa=X&ved=2ahUKEwj1q5jWqMuYAxV6TqQEHQ4_Do8Q3PALegQIKBAE&biw=1920&bih=945&dpr=1",
+      "avis": [],
+      "menu": "Témoignages",
+      "ancre": "temoignages",
+      "_template": "temoignages"
     },
     {
-      "_template": "contact",
-      "menu": "Contact",
-      "ancre": "contact",
       "titre": "Contact",
       "texte": "Appelez-moi et nous trouverons ensemble le soin qui vous convient. Je reçois uniquement sur rendez-vous.",
       "telephone_titre": "Téléphone et SMS",
@@ -150,7 +143,13 @@
         }
       ],
       "domicile_titre": "À domicile",
-      "domicile_texte": "Je me déplace chez vous dans les environs. Appelez-moi pour convenir du secteur."
+      "domicile_texte": "Je me déplace chez vous dans les environs. Appelez-moi pour convenir du secteur.",
+      "menu": "Contact",
+      "ancre": "contact",
+      "_template": "contact"
     }
-  ]
+  ],
+  "meta_titre": "Amessence Harmonie, Aude relaxologue",
+  "meta_description": "Aude, masseuse relaxologue et infirmière à Alban (Tarn) et Laval-Roquecezière (Aveyron) : massages ayurvédiques, réflexologie faciale Dien Chan, soins énergétiques, yoga Viniyoga.",
+  "meta_search": "Site vitrine une page d'une masseuse relaxologue qui parle à la première personne : massages ayurvédiques, réflexologie faciale, soins énergétiques et yoga. On y découvre la praticienne et son parcours, les soins, le déroulé d'une séance et les moyens de la contacter. Style minimaliste japandi en rose pastel, lignes fines, encre charbon, photo de mains qui massent et feuille de ginkgo turquoise en fond d'accueil et vignettes photo pour chaque soin."
 }
